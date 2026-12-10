@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>Mijn Receptenboek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mijn Receptenboek home"><span class="brand-mark">✿</span><span>Mijn Receptenboek</span></a>
+    <nav><a href="index.html">Home</a><a href="#categorieën">Categorieën</a><a href="favorieten.html">♡ Favorieten</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Jouw persoonlijke kookboek</p>
+        <h1>Voor elke dag<br><em>iets lekkers.</em></h1>
+        <p class="intro">Al je favoriete recepten op één fijne plek. Zoek, ontdek en kook erop los.</p>
+        <a class="button" href="#categorieën">Ontdek de recepten <span>↗</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Een tafel met heerlijke gerechten"></div>
+    </section>
+
+    <section class="section" id="categorieën">
+      <div class="section-heading">
+        <div><p class="eyebrow">Blader op soort</p><h2>Wat gaan we maken?</h2></div>
+        <p class="muted">Kies een categorie en vind jouw volgende favoriet.</p>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">Een beetje inspiratie</p><h2>Recepten om van te genieten</h2></div>
+        <a class="text-link" href="categorie.html?cat=all">Bekijk alles ↗</a>
+      </div>
+      <div class="recipe-grid" id="featured-grid"></div>
+    </section>
+  </main>
+  <footer><span>Met liefde verzameld, met smaak gemaakt.</span><a href="favorieten.html">Mijn favorieten ♡</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>

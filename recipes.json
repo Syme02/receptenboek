@@ -1,0 +1,220 @@
+[
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti bolognese",
+    "category": "hoofdgerechten",
+    "time": "35 min",
+    "servings": 4,
+    "description": "Een echte klassieker met een rijke tomatensaus en heerlijk gehakt.",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "400 g",
+        "name": "spaghetti"
+      },
+      {
+        "amount": "300 g",
+        "name": "gehakt"
+      },
+      {
+        "amount": "1",
+        "name": "ui"
+      },
+      {
+        "amount": "2 teentjes",
+        "name": "look"
+      },
+      {
+        "amount": "400 g",
+        "name": "tomatenblokjes"
+      },
+      {
+        "amount": "1 el",
+        "name": "tomatenpuree"
+      }
+    ],
+    "steps": [
+      "Snipper de ui en de look fijn.",
+      "Bak het gehakt rul in een pan en voeg ui en look toe.",
+      "Roer de tomatenpuree en tomatenblokjes erdoor en laat 20 minuten sudderen.",
+      "Kook de spaghetti gaar volgens de verpakking en serveer met de saus."
+    ]
+  },
+  {
+    "id": "tomatensoep",
+    "name": "Romige tomatensoep",
+    "category": "soepen",
+    "time": "30 min",
+    "servings": 4,
+    "description": "Een zachte, eenvoudige soep voor een gezellige lunch of avond.",
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "1 kg",
+        "name": "rijpe tomaten"
+      },
+      {
+        "amount": "1",
+        "name": "ui"
+      },
+      {
+        "amount": "750 ml",
+        "name": "groentebouillon"
+      },
+      {
+        "amount": "100 ml",
+        "name": "room"
+      },
+      {
+        "amount": "1 el",
+        "name": "olijfolie"
+      }
+    ],
+    "steps": [
+      "Snijd de tomaten en ui grof.",
+      "Stoof de ui in olijfolie en voeg de tomaten toe.",
+      "Giet de bouillon erbij en laat 20 minuten koken.",
+      "Mix glad en roer de room erdoor. Kruid naar smaak."
+    ]
+  },
+  {
+    "id": "chocolademousse",
+    "name": "Chocolademousse",
+    "category": "desserts",
+    "time": "20 min + opstijven",
+    "servings": 6,
+    "description": "Luchtige chocolademousse met pure chocolade.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "200 g",
+        "name": "pure chocolade"
+      },
+      {
+        "amount": "4",
+        "name": "eieren"
+      },
+      {
+        "amount": "30 g",
+        "name": "suiker"
+      },
+      {
+        "amount": "1 snufje",
+        "name": "zout"
+      }
+    ],
+    "steps": [
+      "Smelt de chocolade au bain-marie en laat iets afkoelen.",
+      "Splits de eieren. Klop de eiwitten met zout stijf.",
+      "Klop de dooiers met suiker en meng met de chocolade.",
+      "Spatel het eiwit voorzichtig door het chocolademengsel.",
+      "Verdeel in glaasjes en laat minstens 3 uur opstijven in de koelkast."
+    ]
+  },
+  {
+    "id": "bruschetta",
+    "name": "Bruschetta met tomaat",
+    "category": "hapjes",
+    "time": "15 min",
+    "servings": 4,
+    "description": "Krokant brood met frisse tomaat, basilicum en olijfolie.",
+    "image": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "1",
+        "name": "stokbrood"
+      },
+      {
+        "amount": "3",
+        "name": "tomaten"
+      },
+      {
+        "amount": "1 teentje",
+        "name": "look"
+      },
+      {
+        "amount": "handvol",
+        "name": "basilicum"
+      },
+      {
+        "amount": "2 el",
+        "name": "olijfolie"
+      }
+    ],
+    "steps": [
+      "Snijd het stokbrood in sneetjes en rooster ze goudbruin.",
+      "Snijd de tomaten in kleine blokjes en meng met basilicum en olijfolie.",
+      "Wrijf het warme brood in met look.",
+      "Schep het tomatenmengsel op het brood en serveer meteen."
+    ]
+  },
+  {
+    "id": "kip-champignonsaus",
+    "name": "Kip met champignonsaus",
+    "category": "hoofdgerechten",
+    "time": "35 min",
+    "servings": 4,
+    "description": "Malse kip met een romige saus en gebakken champignons.",
+    "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "4",
+        "name": "kipfilets"
+      },
+      {
+        "amount": "250 g",
+        "name": "champignons"
+      },
+      {
+        "amount": "200 ml",
+        "name": "room"
+      },
+      {
+        "amount": "1",
+        "name": "sjalot"
+      },
+      {
+        "amount": "1 el",
+        "name": "boter"
+      }
+    ],
+    "steps": [
+      "Kruid de kipfilets en bak ze goudbruin en gaar.",
+      "Snipper de sjalot en snijd de champignons in plakjes.",
+      "Bak de champignons met sjalot in boter.",
+      "Voeg room toe, laat kort inkoken en serveer de saus bij de kip."
+    ]
+  },
+  {
+    "id": "vinaigrette",
+    "name": "Frisse vinaigrette",
+    "category": "sauzen",
+    "time": "5 min",
+    "servings": 4,
+    "description": "Een eenvoudige dressing voor salades en rauwkost.",
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      {
+        "amount": "3 el",
+        "name": "olijfolie"
+      },
+      {
+        "amount": "1 el",
+        "name": "wittewijnazijn"
+      },
+      {
+        "amount": "1 tl",
+        "name": "mosterd"
+      },
+      {
+        "amount": "1 tl",
+        "name": "honing"
+      }
+    ],
+    "steps": [
+      "Doe azijn, mosterd en honing in een kommetje.",
+      "Klop de olijfolie er geleidelijk door.",
+      "Breng op smaak met peper en zout."
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec"><title>Recepten — Mijn Receptenboek</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✿</span><span>Mijn Receptenboek</span></a>
+    <nav><a href="index.html">Home</a><a href="index.html#categorieën">Categorieën</a><a href="favorieten.html">♡ Favorieten</a></nav>
+  </header>
+  <main class="listing-page">
+    <a class="back-link" href="index.html">← Terug naar home</a>
+    <p class="eyebrow">Jouw collectie</p><h1 id="page-title">Recepten</h1>
+    <p class="intro narrow" id="page-intro">Zoek op gerecht, ingrediënt of benodigdheid.</p>
+    <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Zoek op naam of ingrediënt…" autocomplete="off"><kbd>⌘ / Ctrl K</kbd></label>
+    <div class="listing-meta"><span id="result-count"></span><button class="clear-button" id="clear-search" hidden>Wis zoekopdracht ×</button></div>
+    <div class="recipe-grid" id="recipe-grid"></div>
+    <div class="empty-state" id="empty-state" hidden><span>🥄</span><h2>Geen recepten gevonden</h2><p>Probeer een andere zoekterm of kies een andere categorie.</p></div>
+  </main>
+  <footer><span>Met liefde verzameld, met smaak gemaakt.</span><a href="favorieten.html">Mijn favorieten ♡</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
