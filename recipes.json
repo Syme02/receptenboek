@@ -8,36 +8,27 @@
     "description": "Een echte klassieker met een rijke tomatensaus en heerlijk gehakt.",
     "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "400 g",
-        "name": "spaghetti"
-      },
-      {
-        "amount": "300 g",
-        "name": "gehakt"
-      },
-      {
-        "amount": "1",
-        "name": "ui"
-      },
-      {
-        "amount": "2 teentjes",
-        "name": "look"
-      },
-      {
-        "amount": "400 g",
-        "name": "tomatenblokjes"
-      },
-      {
-        "amount": "1 el",
-        "name": "tomatenpuree"
-      }
+      { "amount": "400 g", "name": "spaghetti" },
+      { "amount": "300 g", "name": "gehakt" },
+      { "amount": "1", "name": "ui" },
+      { "amount": "2 teentjes", "name": "look" },
+      { "amount": "400 g", "name": "tomatenblokjes" },
+      { "amount": "1 el", "name": "tomatenpuree" },
+      { "amount": "1 el", "name": "olijfolie" },
+      { "amount": "1", "name": "wortel" },
+      { "amount": "1 stengel", "name": "selder" },
+      { "amount": "1 tl", "name": "Italiaanse kruiden" },
+      { "amount": "naar smaak", "name": "peper en zout" }
     ],
     "steps": [
-      "Snipper de ui en de look fijn.",
-      "Bak het gehakt rul in een pan en voeg ui en look toe.",
-      "Roer de tomatenpuree en tomatenblokjes erdoor en laat 20 minuten sudderen.",
-      "Kook de spaghetti gaar volgens de verpakking en serveer met de saus."
+      "Snipper de ui en de look fijn. Snijd de wortel en selder in kleine blokjes.",
+      "Verhit de olijfolie in een pan en bak het gehakt rul.",
+      "Voeg de ui, look, wortel en selder toe en laat enkele minuten meestoven.",
+      "Roer de tomatenpuree erdoor en laat kort meebakken.",
+      "Voeg de tomatenblokjes en Italiaanse kruiden toe.",
+      "Laat de saus ongeveer 20 minuten zachtjes sudderen. Kruid met peper en zout.",
+      "Kook de spaghetti gaar volgens de aanwijzingen op de verpakking.",
+      "Giet de spaghetti af en serveer met de bolognesesaus."
     ]
   },
   {
@@ -49,32 +40,23 @@
     "description": "Een zachte, eenvoudige soep voor een gezellige lunch of avond.",
     "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "1 kg",
-        "name": "rijpe tomaten"
-      },
-      {
-        "amount": "1",
-        "name": "ui"
-      },
-      {
-        "amount": "750 ml",
-        "name": "groentebouillon"
-      },
-      {
-        "amount": "100 ml",
-        "name": "room"
-      },
-      {
-        "amount": "1 el",
-        "name": "olijfolie"
-      }
+      { "amount": "1 kg", "name": "rijpe tomaten" },
+      { "amount": "1", "name": "ui" },
+      { "amount": "750 ml", "name": "groentebouillon" },
+      { "amount": "100 ml", "name": "room" },
+      { "amount": "1 el", "name": "olijfolie" },
+      { "amount": "1", "name": "wortel" },
+      { "amount": "1 teentje", "name": "look" },
+      { "amount": "naar smaak", "name": "peper en zout" }
     ],
     "steps": [
-      "Snijd de tomaten en ui grof.",
-      "Stoof de ui in olijfolie en voeg de tomaten toe.",
-      "Giet de bouillon erbij en laat 20 minuten koken.",
-      "Mix glad en roer de room erdoor. Kruid naar smaak."
+      "Snijd de tomaten, ui en wortel grof. Pel de look.",
+      "Stoof de ui, wortel en look in olijfolie.",
+      "Voeg de tomaten toe en laat enkele minuten meestoven.",
+      "Giet de groentebouillon erbij en laat ongeveer 20 minuten koken.",
+      "Mix de soep glad met een staafmixer.",
+      "Roer de room erdoor en breng op smaak met peper en zout.",
+      "Serveer warm."
     ]
   },
   {
@@ -86,22 +68,10 @@
     "description": "Luchtige chocolademousse met pure chocolade.",
     "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "200 g",
-        "name": "pure chocolade"
-      },
-      {
-        "amount": "4",
-        "name": "eieren"
-      },
-      {
-        "amount": "30 g",
-        "name": "suiker"
-      },
-      {
-        "amount": "1 snufje",
-        "name": "zout"
-      }
+      { "amount": "200 g", "name": "pure chocolade" },
+      { "amount": "4", "name": "eieren" },
+      { "amount": "30 g", "name": "suiker" },
+      { "amount": "1 snufje", "name": "zout" }
     ],
     "steps": [
       "Smelt de chocolade au bain-marie en laat iets afkoelen.",
@@ -120,30 +90,17 @@
     "description": "Krokant brood met frisse tomaat, basilicum en olijfolie.",
     "image": "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "1",
-        "name": "stokbrood"
-      },
-      {
-        "amount": "3",
-        "name": "tomaten"
-      },
-      {
-        "amount": "1 teentje",
-        "name": "look"
-      },
-      {
-        "amount": "handvol",
-        "name": "basilicum"
-      },
-      {
-        "amount": "2 el",
-        "name": "olijfolie"
-      }
+      { "amount": "1", "name": "stokbrood" },
+      { "amount": "3", "name": "tomaten" },
+      { "amount": "1 teentje", "name": "look" },
+      { "amount": "1 handvol", "name": "basilicum" },
+      { "amount": "2 el", "name": "olijfolie" },
+      { "amount": "naar smaak", "name": "peper en zout" }
     ],
     "steps": [
       "Snijd het stokbrood in sneetjes en rooster ze goudbruin.",
       "Snijd de tomaten in kleine blokjes en meng met basilicum en olijfolie.",
+      "Breng het tomatenmengsel op smaak met peper en zout.",
       "Wrijf het warme brood in met look.",
       "Schep het tomatenmengsel op het brood en serveer meteen."
     ]
@@ -157,32 +114,22 @@
     "description": "Malse kip met een romige saus en gebakken champignons.",
     "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "4",
-        "name": "kipfilets"
-      },
-      {
-        "amount": "250 g",
-        "name": "champignons"
-      },
-      {
-        "amount": "200 ml",
-        "name": "room"
-      },
-      {
-        "amount": "1",
-        "name": "sjalot"
-      },
-      {
-        "amount": "1 el",
-        "name": "boter"
-      }
+      { "amount": "4", "name": "kipfilets" },
+      { "amount": "250 g", "name": "champignons" },
+      { "amount": "200 ml", "name": "room" },
+      { "amount": "1", "name": "sjalot" },
+      { "amount": "1 el", "name": "boter" },
+      { "amount": "1 el", "name": "olijfolie" },
+      { "amount": "naar smaak", "name": "peper en zout" }
     ],
     "steps": [
-      "Kruid de kipfilets en bak ze goudbruin en gaar.",
+      "Kruid de kipfilets met peper en zout.",
+      "Verhit de olijfolie en bak de kipfilets goudbruin en gaar. Haal ze uit de pan en houd warm.",
       "Snipper de sjalot en snijd de champignons in plakjes.",
-      "Bak de champignons met sjalot in boter.",
-      "Voeg room toe, laat kort inkoken en serveer de saus bij de kip."
+      "Smelt de boter in dezelfde pan en bak de champignons met de sjalot.",
+      "Voeg de room toe en laat de saus kort inkoken.",
+      "Breng op smaak met peper en zout.",
+      "Serveer de champignonsaus bij de kip."
     ]
   },
   {
@@ -194,136 +141,65 @@
     "description": "Een eenvoudige dressing voor salades en rauwkost.",
     "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=80",
     "ingredients": [
-      {
-        "amount": "3 el",
-        "name": "olijfolie"
-      },
-      {
-        "amount": "1 el",
-        "name": "wittewijnazijn"
-      },
-      {
-        "amount": "1 tl",
-        "name": "mosterd"
-      },
-      {
-        "amount": "1 tl",
-        "name": "honing"
-      }
+      { "amount": "3 el", "name": "olijfolie" },
+      { "amount": "1 el", "name": "wittewijnazijn" },
+      { "amount": "1 tl", "name": "mosterd" },
+      { "amount": "1 tl", "name": "honing" },
+      { "amount": "naar smaak", "name": "peper en zout" }
     ],
     "steps": [
-      "Doe azijn, mosterd en honing in een kommetje.",
+      "Doe de azijn, mosterd en honing in een kommetje.",
       "Klop de olijfolie er geleidelijk door.",
       "Breng op smaak met peper en zout."
     ]
   },
-{
-  "id": "ikea-balletjes",
-  "name": "Homemade IKEA-balletjes met roomsaus en puree",
-  "category": "hoofdgerechten",
-  "time": "80 min",
-  "servings": 4,
-  "description": "Zelfgemaakte Zweedse gehaktballetjes met een romige, kruidige roomsaus, smeuïge aardappelpuree en veenbessen.",
-  "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=80",
-  "ingredients": [
-    {
-      "amount": "1 kg",
-      "name": "gemengd gehakt (rund-varken)"
-    },
-    {
-      "amount": "2",
-      "name": "uien"
-    },
-    {
-      "amount": "2,5 kg",
-      "name": "bloemige aardappelen"
-    },
-    {
-      "amount": "2",
-      "name": "eieren"
-    },
-    {
-      "amount": "3 el",
-      "name": "glutenvrij paneermeel"
-    },
-    {
-      "amount": "80 g",
-      "name": "boter"
-    },
-    {
-      "amount": "70 ml",
-      "name": "volle melk"
-    },
-    {
-      "amount": "1 bokaal",
-      "name": "Lacroix rundsfond"
-    },
-    {
-      "amount": "1,5 liter",
-      "name": "water"
-    },
-    {
-      "amount": "2 el",
-      "name": "groentebouillon (Sublimix)"
-    },
-    {
-      "amount": "50 ml",
-      "name": "room"
-    },
-    {
-      "amount": "1 scheut",
-      "name": "Calvados"
-    },
-    {
-      "amount": "4 kneepjes",
-      "name": "kandijsiroop"
-    },
-    {
-      "amount": "1 el",
-      "name": "maïzena"
-    },
-    {
-      "amount": "1 portie",
-      "name": "veenbessen"
-    },
-    {
-      "amount": "1 snufje",
-      "name": "paprikapoeder"
-    },
-    {
-      "amount": "1 snufje",
-      "name": "kaneelpoeder"
-    },
-    {
-      "amount": "1 snufje",
-      "name": "nootmuskaat"
-    },
-    {
-      "amount": "1 snufje",
-      "name": "speculaaskruiden"
-    },
-    {
-      "amount": "naar smaak",
-      "name": "peper en zout"
-    }
-  ],
-  "steps": [
-    "Schil de aardappelen, snijd ze in gelijke stukken en kook ze gaar in gezouten water.",
-    "Snipper de uien fijn. Smelt wat boter in een pan en fruit de uien tot ze mooi goudbruin en zacht zijn. Laat ze even afkoelen.",
-    "Breng de rundsfond samen met het water en de groentebouillon aan de kook.",
-    "Meng het gehakt met de afgekoelde uien, de eieren, paprikapoeder, kaneel, nootmuskaat, speculaaskruiden, peper en zout.",
-    "Kneed alles tot een egaal mengsel. Voeg het paneermeel toe tot het gehaktmengsel voldoende stevig is om balletjes te rollen.",
-    "Rol balletjes van ongeveer 2 à 3 cm diameter.",
-    "Laat de balletjes voorzichtig garen in de kokende bouillon. Zodra ze komen bovendrijven, zijn ze gaar. Haal ze uit de bouillon en houd ze apart.",
-    "Schep 500 tot 800 ml van de bouillon uit de kookpot. Houd deze apart voor de roomsaus. De rest kan gebruikt worden als basis voor soep.",
-    "Verhit boter in een pan en bak de balletjes rondom goudbruin voor een mooi korstje. Haal ze daarna uit de pan en houd ze warm.",
-    "Giet de aardappelen af en stamp ze fijn. Voeg de resterende boter en de melk toe. Breng de puree op smaak met peper, zout en nootmuskaat.",
-    "Gebruik de pan waarin de balletjes gebakken zijn. Blus de aanbaksels met de achtergehouden bouillon en roer goed los.",
-    "Voeg een scheut Calvados toe en flambeer voorzichtig of laat de alcohol volledig uitkoken.",
-    "Voeg de room en de kandijsiroop toe. Roer goed door en laat de saus zachtjes inkoken.",
-    "Meng de maïzena met een klein beetje koud water en voeg dit geleidelijk toe aan de saus tot de gewenste dikte bereikt is.",
-    "Breng de saus verder op smaak met peper en zout.",
-    "Serveer de gehaktballetjes met de aardappelpuree, de warme roomsaus en een portie veenbessen."
-  ]
-}
+  {
+    "id": "ikea-balletjes",
+    "name": "Homemade IKEA-balletjes met roomsaus en puree",
+    "category": "hoofdgerechten",
+    "time": "80 min",
+    "servings": 4,
+    "description": "Zelfgemaakte Zweedse gehaktballetjes met een romige, kruidige roomsaus, smeuïge aardappelpuree en veenbessen.",
+    "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=80",
+    "ingredients": [
+      { "amount": "1 kg", "name": "gemengd gehakt (rund-varken)" },
+      { "amount": "2", "name": "uien" },
+      { "amount": "2,5 kg", "name": "bloemige aardappelen" },
+      { "amount": "2", "name": "eieren" },
+      { "amount": "3 el", "name": "glutenvrij paneermeel" },
+      { "amount": "80 g", "name": "boter" },
+      { "amount": "70 ml", "name": "volle melk" },
+      { "amount": "1 bokaal", "name": "Lacroix rundsfond" },
+      { "amount": "1,5 liter", "name": "water" },
+      { "amount": "2 el", "name": "groentebouillon (Sublimix)" },
+      { "amount": "50 ml", "name": "room" },
+      { "amount": "1 scheut", "name": "Calvados" },
+      { "amount": "4 kneepjes", "name": "kandijsiroop" },
+      { "amount": "1 el", "name": "maïzena" },
+      { "amount": "1 portie", "name": "veenbessen" },
+      { "amount": "1 snufje", "name": "paprikapoeder" },
+      { "amount": "1 snufje", "name": "kaneelpoeder" },
+      { "amount": "1 snufje", "name": "nootmuskaat" },
+      { "amount": "1 snufje", "name": "speculaaskruiden" },
+      { "amount": "naar smaak", "name": "peper en zout" }
+    ],
+    "steps": [
+      "Schil de aardappelen, snijd ze in gelijke stukken en kook ze gaar in gezouten water.",
+      "Snipper de uien fijn. Smelt een deel van de boter in een pan en fruit de uien tot ze mooi goudbruin en zacht zijn. Laat ze even afkoelen.",
+      "Breng de rundsfond samen met het water en de groentebouillon aan de kook.",
+      "Meng het gehakt met de afgekoelde uien, de eieren, paprikapoeder, kaneel, nootmuskaat, speculaaskruiden, peper en zout.",
+      "Kneed alles tot een egaal mengsel. Voeg het paneermeel toe tot het gehaktmengsel voldoende stevig is om balletjes te rollen.",
+      "Rol balletjes van ongeveer 2 à 3 cm diameter.",
+      "Laat de balletjes voorzichtig garen in de bouillon. Haal ze uit de bouillon zodra ze gaar zijn en houd ze apart.",
+      "Schep 500 tot 800 ml van de bouillon uit de kookpot en houd deze apart voor de roomsaus. De rest kan gebruikt worden als basis voor soep.",
+      "Verhit een deel van de resterende boter in een pan en bak de balletjes rondom goudbruin voor een mooi korstje. Haal ze daarna uit de pan en houd ze warm.",
+      "Giet de aardappelen af en stamp ze fijn. Voeg de resterende boter en de melk toe. Breng de puree op smaak met peper, zout en nootmuskaat.",
+      "Gebruik de pan waarin de balletjes gebakken zijn. Blus de aanbaksels met de achtergehouden bouillon en roer goed los.",
+      "Voeg een scheut Calvados toe en flambeer voorzichtig of laat de alcohol volledig uitkoken.",
+      "Voeg de room en de kandijsiroop toe. Roer goed door en laat de saus zachtjes inkoken.",
+      "Meng de maïzena met een klein beetje koud water en voeg dit geleidelijk toe aan de saus tot de gewenste dikte bereikt is.",
+      "Breng de saus verder op smaak met peper en zout.",
+      "Serveer de gehaktballetjes met de aardappelpuree, de warme roomsaus en een portie veenbessen."
+    ]
+  }
 ]
