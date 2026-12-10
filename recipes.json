@@ -216,5 +216,113 @@
       "Klop de olijfolie er geleidelijk door.",
       "Breng op smaak met peper en zout."
     ]
-  }
-]
+  },
+{
+  "id": "ikea-balletjes",
+  "name": "Homemade IKEA-balletjes met roomsaus en puree",
+  "category": "hoofdgerechten",
+  "time": "80 min",
+  "servings": 4,
+  "description": "Zelfgemaakte Zweedse gehaktballetjes met een romige, kruidige roomsaus, smeuïge aardappelpuree en veenbessen.",
+  "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1000&q=80",
+  "ingredients": [
+    {
+      "amount": "1 kg",
+      "name": "gemengd gehakt (rund-varken)"
+    },
+    {
+      "amount": "2",
+      "name": "uien"
+    },
+    {
+      "amount": "2,5 kg",
+      "name": "bloemige aardappelen"
+    },
+    {
+      "amount": "2",
+      "name": "eieren"
+    },
+    {
+      "amount": "3 el",
+      "name": "glutenvrij paneermeel"
+    },
+    {
+      "amount": "80 g",
+      "name": "boter"
+    },
+    {
+      "amount": "70 ml",
+      "name": "volle melk"
+    },
+    {
+      "amount": "1 bokaal",
+      "name": "Lacroix rundsfond"
+    },
+    {
+      "amount": "1,5 liter",
+      "name": "water"
+    },
+    {
+      "amount": "2 el",
+      "name": "groentebouillon (Sublimix)"
+    },
+    {
+      "amount": "50 ml",
+      "name": "room"
+    },
+    {
+      "amount": "1 scheut",
+      "name": "Calvados"
+    },
+    {
+      "amount": "4 kneepjes",
+      "name": "kandijsiroop"
+    },
+    {
+      "amount": "1 el",
+      "name": "maïzena"
+    },
+    {
+      "amount": "1 portie",
+      "name": "veenbessen"
+    },
+    {
+      "amount": "1 snufje",
+      "name": "paprikapoeder"
+    },
+    {
+      "amount": "1 snufje",
+      "name": "kaneelpoeder"
+    },
+    {
+      "amount": "1 snufje",
+      "name": "nootmuskaat"
+    },
+    {
+      "amount": "1 snufje",
+      "name": "speculaaskruiden"
+    },
+    {
+      "amount": "naar smaak",
+      "name": "peper en zout"
+    }
+  ],
+  "steps": [
+    "Schil de aardappelen, snijd ze in gelijke stukken en kook ze gaar in gezouten water.",
+    "Snipper de uien fijn. Smelt wat boter in een pan en fruit de uien tot ze mooi goudbruin en zacht zijn. Laat ze even afkoelen.",
+    "Breng de rundsfond samen met het water en de groentebouillon aan de kook.",
+    "Meng het gehakt met de afgekoelde uien, de eieren, paprikapoeder, kaneel, nootmuskaat, speculaaskruiden, peper en zout.",
+    "Kneed alles tot een egaal mengsel. Voeg het paneermeel toe tot het gehaktmengsel voldoende stevig is om balletjes te rollen.",
+    "Rol balletjes van ongeveer 2 à 3 cm diameter.",
+    "Laat de balletjes voorzichtig garen in de kokende bouillon. Zodra ze komen bovendrijven, zijn ze gaar. Haal ze uit de bouillon en houd ze apart.",
+    "Schep 500 tot 800 ml van de bouillon uit de kookpot. Houd deze apart voor de roomsaus. De rest kan gebruikt worden als basis voor soep.",
+    "Verhit boter in een pan en bak de balletjes rondom goudbruin voor een mooi korstje. Haal ze daarna uit de pan en houd ze warm.",
+    "Giet de aardappelen af en stamp ze fijn. Voeg de resterende boter en de melk toe. Breng de puree op smaak met peper, zout en nootmuskaat.",
+    "Gebruik de pan waarin de balletjes gebakken zijn. Blus de aanbaksels met de achtergehouden bouillon en roer goed los.",
+    "Voeg een scheut Calvados toe en flambeer voorzichtig of laat de alcohol volledig uitkoken.",
+    "Voeg de room en de kandijsiroop toe. Roer goed door en laat de saus zachtjes inkoken.",
+    "Meng de maïzena met een klein beetje koud water en voeg dit geleidelijk toe aan de saus tot de gewenste dikte bereikt is.",
+    "Breng de saus verder op smaak met peper en zout.",
+    "Serveer de gehaktballetjes met de aardappelpuree, de warme roomsaus en een portie veenbessen."
+  ]
+}
